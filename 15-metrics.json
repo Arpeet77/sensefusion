@@ -1,0 +1,234 @@
+{
+ "detection_event_level": {
+  "dropout_bias": {
+   "events": 13,
+   "detected": 13,
+   "median_delay_h": 0.0
+  },
+  "dropout": {
+   "events": 14,
+   "detected": 14,
+   "median_delay_h": 0.0
+  },
+  "noise": {
+   "events": 12,
+   "detected": 12,
+   "median_delay_h": 10.0
+  },
+  "drift": {
+   "events": 9,
+   "detected": 6,
+   "median_delay_h": 35.0
+  },
+  "stuck": {
+   "events": 4,
+   "detected": 4,
+   "median_delay_h": 11.0
+  }
+ },
+ "false_flag_rate_clean_rows_with_faults_elsewhere": 0.030808523058960886,
+ "false_flag_rate_fully_clean_run": 0.016453014374597726,
+ "sample_recall_stuck_drift_noise": 0.515713549716641,
+ "reconstruction_RMSE_raw_units_by_fault": {
+  "stuck": {
+   "raw_sensor_nRMSE": 1.7413671440893033,
+   "last_good_value (oracle)_nRMSE": 1.702461362815556,
+   "hour_of_day_mean_nRMSE": 1.1758315709737612,
+   "SenseFusion_nRMSE": 0.44658207980958414,
+   "interval_coverage_on_inferred_rows": 0.8690909090909091,
+   "rows": 319
+  },
+  "drift": {
+   "raw_sensor_nRMSE": 0.8372904949046933,
+   "last_good_value (oracle)_nRMSE": 0.7935606432375807,
+   "hour_of_day_mean_nRMSE": 0.9914975163723726,
+   "SenseFusion_nRMSE": 0.7183679817935876,
+   "interval_coverage_on_inferred_rows": 0.7711864406779662,
+   "rows": 597
+  },
+  "noise": {
+   "raw_sensor_nRMSE": 0.6001653829956102,
+   "last_good_value (oracle)_nRMSE": 1.269855131148957,
+   "hour_of_day_mean_nRMSE": 0.7164897391728595,
+   "SenseFusion_nRMSE": 0.4632372352333409,
+   "interval_coverage_on_inferred_rows": 0.9098497495826378,
+   "rows": 1016
+  },
+  "dropout": {
+   "raw_sensor_nRMSE": null,
+   "last_good_value (oracle)_nRMSE": 1.0775996882729204,
+   "hour_of_day_mean_nRMSE": 0.995140968630763,
+   "SenseFusion_nRMSE": 0.39005850927968466,
+   "interval_coverage_on_inferred_rows": 0.8418940609951846,
+   "rows": 1246
+  },
+  "dropout_bias": {
+   "raw_sensor_nRMSE": 0.657730558928891,
+   "last_good_value (oracle)_nRMSE": 1.4796706160887179,
+   "hour_of_day_mean_nRMSE": 1.1768411173927937,
+   "SenseFusion_nRMSE": 0.4766884549779968,
+   "interval_coverage_on_inferred_rows": 0.8763608087091758,
+   "rows": 2985
+  }
+ },
+ "overall_flagged_rows": 5553,
+ "overall_coverage_flagged_rows": 0.8429677651719791,
+ "overall_mean_interval_width_over_channel_std": 1.1948662471721379,
+ "heldout_interval_coverage_20pct_input_masking_nominal_90": {
+  "PM2.5": 0.8844011142061281,
+  "PM10": 0.9318971507991661,
+  "D_PM2.5": 0.8740382894972267,
+  "W_PM2.5": 0.8994277787411132,
+  "NO2": 0.8775402014490192,
+  "CO": 0.8856243441762854,
+  "O3": 0.8978295394388566,
+  "D_NO2": 0.8971135115990791,
+  "W_NO2": 0.9436448760187273,
+  "TEMP": 0.9098727210182318,
+  "PRES": 0.8716890264877881,
+  "DEWP": 0.8362573099415205,
+  "WSPM": 0.8960481099656358
+ },
+ "cross_sensor_inference_all_healthy": {
+  "PM2.5": {
+   "rmse": 21.055074829537116,
+   "r2": 0.944980615039683,
+   "hour_mean_rmse": 89.46238282389636
+  },
+  "PM10": {
+   "rmse": 30.83937097567129,
+   "r2": 0.8925132255588386,
+   "hour_mean_rmse": 95.73710098579437
+  },
+  "D_PM2.5": {
+   "rmse": 33.37705649594604,
+   "r2": 0.8861205783115653,
+   "hour_mean_rmse": 98.67394336658258
+  },
+  "W_PM2.5": {
+   "rmse": 28.314960214483317,
+   "r2": 0.8953941409833848,
+   "hour_mean_rmse": 87.46625366354438
+  },
+  "NO2": {
+   "rmse": 14.925783385397413,
+   "r2": 0.8553533387942764,
+   "hour_mean_rmse": 38.39211613058797
+  },
+  "CO": {
+   "rmse": 591.1701884158329,
+   "r2": 0.8366570726307869,
+   "hour_mean_rmse": 1470.3851861605056
+  },
+  "O3": {
+   "rmse": 26.86001452980897,
+   "r2": 0.7683968914605277,
+   "hour_mean_rmse": 50.60714309902601
+  },
+  "D_NO2": {
+   "rmse": 14.532571317465171,
+   "r2": 0.8361153270343366,
+   "hour_mean_rmse": 35.31596249315498
+  },
+  "W_NO2": {
+   "rmse": 16.176964585526182,
+   "r2": 0.82299541853686,
+   "hour_mean_rmse": 38.485176241318555
+  },
+  "TEMP": {
+   "rmse": 2.712503092817997,
+   "r2": 0.9508405493010286,
+   "hour_mean_rmse": 12.137285551975701
+  },
+  "PRES": {
+   "rmse": 5.871461920815025,
+   "r2": 0.6859039734168679,
+   "hour_mean_rmse": 11.493128314138724
+  },
+  "DEWP": {
+   "rmse": 4.039902285144025,
+   "r2": 0.9240772419741252,
+   "hour_mean_rmse": 14.66800624674674
+  },
+  "WSPM": {
+   "rmse": 0.8288565896523452,
+   "r2": 0.4071817460473858,
+   "hour_mean_rmse": 1.0271387569812518
+  }
+ },
+ "thresholds": {
+  "PM2.5": [
+   3.3958922529093987,
+   3.047335598341926,
+   3.0311506260180323
+  ],
+  "PM10": [
+   3.6758057248262657,
+   3.2235969167885066,
+   2.9867222725838487
+  ],
+  "D_PM2.5": [
+   3.6091272256320512,
+   2.8605952746823196,
+   2.883583047383256
+  ],
+  "W_PM2.5": [
+   2.9897849700911876,
+   2.311159080906917,
+   2.9808996176261613
+  ],
+  "NO2": [
+   3.0256742070063116,
+   2.653090835253111,
+   2.388639319420377
+  ],
+  "CO": [
+   3.5731315794342664,
+   3.323993630109731,
+   2.3344735397385077
+  ],
+  "O3": [
+   4.081366638283653,
+   3.8550704947068306,
+   2.7140321948325457
+  ],
+  "D_NO2": [
+   3.543818545973659,
+   3.1802151445020197,
+   2.228697478822865
+  ],
+  "W_NO2": [
+   4.171464853449725,
+   3.498964072503365,
+   2.5517806030878543
+  ],
+  "TEMP": [
+   4.164734603141028,
+   3.9097888909012926,
+   1.94957185379625
+  ],
+  "PRES": [
+   3.507416093387958,
+   3.2930101545946364,
+   2.1770364641853535
+  ],
+  "DEWP": [
+   3.1551615740136705,
+   2.9470830034499134,
+   2.439537806323881
+  ],
+  "WSPM": [
+   2.683041991890241,
+   2.63782137615141,
+   1.7891201970743873
+  ]
+ },
+ "recalibration_after_return": {
+  "raw_returned_sensor_nRMSE": 0.657730558928891,
+  "fused_without_recalibration_nRMSE": 0.6045829693074782,
+  "fused_with_recalibration_nRMSE": 0.4500747674936982,
+  "windows": 13,
+  "share_of_window_still_flagged_with_recal": 0.22206959706959703,
+  "share_of_window_still_flagged_without_recal": 0.30631868131868134
+ }
+}

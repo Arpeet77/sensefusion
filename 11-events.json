@@ -1,0 +1,340 @@
+[
+ {
+  "ch": "PM2.5",
+  "kind": "dropout_bias",
+  "start": 2383,
+  "len": 57,
+  "bias_end": 2608,
+  "bias": 62.83979666441535
+ },
+ {
+  "ch": "PM2.5",
+  "kind": "dropout_bias",
+  "start": 2550,
+  "len": 71,
+  "bias_end": 2789,
+  "bias": -62.83979666441535
+ },
+ {
+  "ch": "PM2.5",
+  "kind": "dropout_bias",
+  "start": 4065,
+  "len": 57,
+  "bias_end": 4290,
+  "bias": -62.83979666441535
+ },
+ {
+  "ch": "PM2.5",
+  "kind": "dropout",
+  "start": 5234,
+  "len": 82
+ },
+ {
+  "ch": "PM10",
+  "kind": "noise",
+  "start": 26,
+  "len": 103
+ },
+ {
+  "ch": "PM10",
+  "kind": "drift",
+  "start": 4066,
+  "len": 46
+ },
+ {
+  "ch": "PM10",
+  "kind": "dropout_bias",
+  "start": 4401,
+  "len": 47,
+  "bias_end": 4616,
+  "bias": 65.85121080327333
+ },
+ {
+  "ch": "PM10",
+  "kind": "noise",
+  "start": 4564,
+  "len": 112
+ },
+ {
+  "ch": "D_PM2.5",
+  "kind": "noise",
+  "start": 47,
+  "len": 45
+ },
+ {
+  "ch": "D_PM2.5",
+  "kind": "dropout",
+  "start": 1370,
+  "len": 117
+ },
+ {
+  "ch": "D_PM2.5",
+  "kind": "dropout",
+  "start": 2556,
+  "len": 60
+ },
+ {
+  "ch": "D_PM2.5",
+  "kind": "dropout_bias",
+  "start": 4073,
+  "len": 59,
+  "bias_end": 4300,
+  "bias": -69.24083609864358
+ },
+ {
+  "ch": "W_PM2.5",
+  "kind": "noise",
+  "start": 706,
+  "len": 88
+ },
+ {
+  "ch": "W_PM2.5",
+  "kind": "dropout",
+  "start": 1550,
+  "len": 66
+ },
+ {
+  "ch": "W_PM2.5",
+  "kind": "dropout",
+  "start": 2218,
+  "len": 113
+ },
+ {
+  "ch": "W_PM2.5",
+  "kind": "stuck",
+  "start": 5244,
+  "len": 97
+ },
+ {
+  "ch": "NO2",
+  "kind": "dropout_bias",
+  "start": 374,
+  "len": 54,
+  "bias_end": 596,
+  "bias": 27.47383863710409
+ },
+ {
+  "ch": "NO2",
+  "kind": "dropout_bias",
+  "start": 1880,
+  "len": 58,
+  "bias_end": 2106,
+  "bias": 27.47383863710409
+ },
+ {
+  "ch": "NO2",
+  "kind": "dropout_bias",
+  "start": 2388,
+  "len": 85,
+  "bias_end": 2641,
+  "bias": 27.47383863710409
+ },
+ {
+  "ch": "NO2",
+  "kind": "dropout",
+  "start": 4415,
+  "len": 79
+ },
+ {
+  "ch": "CO",
+  "kind": "dropout",
+  "start": 212,
+  "len": 102
+ },
+ {
+  "ch": "CO",
+  "kind": "stuck",
+  "start": 715,
+  "len": 83
+ },
+ {
+  "ch": "CO",
+  "kind": "drift",
+  "start": 2891,
+  "len": 52
+ },
+ {
+  "ch": "CO",
+  "kind": "stuck",
+  "start": 3740,
+  "len": 54
+ },
+ {
+  "ch": "O3",
+  "kind": "drift",
+  "start": 3384,
+  "len": 114
+ },
+ {
+  "ch": "O3",
+  "kind": "dropout_bias",
+  "start": 4398,
+  "len": 90,
+  "bias_end": 4656,
+  "bias": -39.072429159082795
+ },
+ {
+  "ch": "O3",
+  "kind": "dropout",
+  "start": 4748,
+  "len": 71
+ },
+ {
+  "ch": "O3",
+  "kind": "dropout_bias",
+  "start": 5243,
+  "len": 59,
+  "bias_end": 5470,
+  "bias": 39.072429159082795
+ },
+ {
+  "ch": "D_NO2",
+  "kind": "dropout_bias",
+  "start": 1033,
+  "len": 48,
+  "bias_end": 1249,
+  "bias": 25.13100117500617
+ },
+ {
+  "ch": "D_NO2",
+  "kind": "noise",
+  "start": 3405,
+  "len": 65
+ },
+ {
+  "ch": "D_NO2",
+  "kind": "dropout",
+  "start": 3565,
+  "len": 71
+ },
+ {
+  "ch": "D_NO2",
+  "kind": "noise",
+  "start": 4560,
+  "len": 111
+ },
+ {
+  "ch": "W_NO2",
+  "kind": "dropout_bias",
+  "start": 2391,
+  "len": 42,
+  "bias_end": 2601,
+  "bias": -26.91785675630003
+ },
+ {
+  "ch": "W_NO2",
+  "kind": "drift",
+  "start": 3400,
+  "len": 56
+ },
+ {
+  "ch": "W_NO2",
+  "kind": "dropout",
+  "start": 5069,
+  "len": 111
+ },
+ {
+  "ch": "W_NO2",
+  "kind": "dropout_bias",
+  "start": 5239,
+  "len": 106,
+  "bias_end": 5513,
+  "bias": 26.91785675630003
+ },
+ {
+  "ch": "TEMP",
+  "kind": "dropout",
+  "start": 192,
+  "len": 62
+ },
+ {
+  "ch": "TEMP",
+  "kind": "dropout",
+  "start": 2548,
+  "len": 99
+ },
+ {
+  "ch": "TEMP",
+  "kind": "noise",
+  "start": 3900,
+  "len": 69
+ },
+ {
+  "ch": "TEMP",
+  "kind": "stuck",
+  "start": 4398,
+  "len": 89
+ },
+ {
+  "ch": "PRES",
+  "kind": "drift",
+  "start": 545,
+  "len": 38
+ },
+ {
+  "ch": "PRES",
+  "kind": "noise",
+  "start": 2211,
+  "len": 91
+ },
+ {
+  "ch": "PRES",
+  "kind": "noise",
+  "start": 2732,
+  "len": 111
+ },
+ {
+  "ch": "PRES",
+  "kind": "drift",
+  "start": 3218,
+  "len": 89
+ },
+ {
+  "ch": "DEWP",
+  "kind": "dropout",
+  "start": 1369,
+  "len": 120
+ },
+ {
+  "ch": "DEWP",
+  "kind": "drift",
+  "start": 1710,
+  "len": 48
+ },
+ {
+  "ch": "DEWP",
+  "kind": "drift",
+  "start": 4077,
+  "len": 42
+ },
+ {
+  "ch": "DEWP",
+  "kind": "drift",
+  "start": 5250,
+  "len": 114
+ },
+ {
+  "ch": "WSPM",
+  "kind": "noise",
+  "start": 711,
+  "len": 76
+ },
+ {
+  "ch": "WSPM",
+  "kind": "noise",
+  "start": 869,
+  "len": 74
+ },
+ {
+  "ch": "WSPM",
+  "kind": "noise",
+  "start": 3572,
+  "len": 74
+ },
+ {
+  "ch": "WSPM",
+  "kind": "dropout",
+  "start": 4069,
+  "len": 97
+ }
+]
