@@ -5,7 +5,7 @@ from sensefusion.core import make_schedule, NAMES, CHANNELS
 
 P = load_panel('data/raw')
 m = SenseFusion(n_trees=150, clip=float(sys.argv[1]) if len(sys.argv)>1 else 4.0, thr_q=float(sys.argv[2]) if len(sys.argv)>2 else 0.995).fit(P, ('2013-03-01', '2015-06-30'), ('2015-07-01', '2016-06-30'))
-joblib.dump(m, 'models/sensefusion.joblib', compress=3)
+joblib.dump(m, 'models/21-sensefusion.joblib', compress=3)
 test = P.loc['2016-07-01':'2017-02-28']
 test.to_csv('data/test_panel.csv')
 ev = make_schedule(test.index, seed=1)
