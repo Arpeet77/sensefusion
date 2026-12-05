@@ -12,7 +12,7 @@ st.caption('13 sensors, 3 types (particulate, gas, meteorological) from 3 Beijin
 
 @st.cache_resource
 def load():
-    m = joblib.load('models/sensefusion.joblib')
+    m = joblib.load('models/21-sensefusion.joblib')
     p = pd.read_csv('data/test_panel.csv', index_col=0, parse_dates=True)
     return m, p
 m, panel = load()
