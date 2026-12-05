@@ -3,7 +3,7 @@ import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 sys.path.insert(0, '.')
 from sensefusion import *
 from sensefusion.core import NAMES
-m = joblib.load('models/sensefusion.joblib')
+m = joblib.load('models/21-sensefusion.joblib')
 test = pd.read_csv('data/test_panel.csv', index_col=0, parse_dates=True)
 ev = json.load(open('results/events.json'))
 obs, fault = inject_faults(test, ev)
